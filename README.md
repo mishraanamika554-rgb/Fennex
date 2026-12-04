@@ -1,4 +1,4 @@
-# Fennex Backend – SharePoint, HotSync & Rig API
+# Fennex – SharePoint(spfx), HotSync & Rig API
 
 ## Overview
 This repository contains the backend and SharePoint development work completed as part of Fennex technical onboarding. It focuses on integrating SharePoint with SQL Server, developing REST APIs, managing customer rig information, and generating Excel and Word reports using OpenXML.
