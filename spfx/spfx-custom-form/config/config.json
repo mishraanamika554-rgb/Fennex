@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "custom-list-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/customListForm/CustomListFormWebPart.js",
+          "manifest": "./src/webparts/customListForm/CustomListFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CustomListFormWebPartStrings": "lib/webparts/customListForm/loc/{locale}.js"
+  }
+}

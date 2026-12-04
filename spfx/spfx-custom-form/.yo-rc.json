@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "spfx-custom-form",
+    "libraryId": "e2e7eb0a-6524-479a-849d-06ad05276be0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-custom-form",
+    "solutionShortDescription": "spfx-custom-form description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

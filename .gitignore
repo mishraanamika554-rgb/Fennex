@@ -1,0 +1,32 @@
+# ---- SPFx / Node ----
+node_modules/
+dist/
+lib/
+temp/
+release/
+solution/
+*.sppkg
+.heft/
+*.log
+npm-debug.log*
+
+# ---- .NET (RigApi + HotSync) ----
+bin/
+obj/
+.vs/
+*.user
+*.suo
+appsettings.Development.json
+appsettings.Local.json
+
+# ---- Database backups ----
+*.bak
+*.mdf
+*.ldf
+
+# ---- Secrets / system files ----
+.env
+*.zip
+.DS_Store
+Thumbs.db
+.idea/

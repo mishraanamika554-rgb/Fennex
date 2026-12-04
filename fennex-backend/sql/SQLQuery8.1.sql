@@ -1,0 +1,1 @@
+DELETE FROM dbo.CustomerRigInformation_Log WHERE Flag = 'U';
